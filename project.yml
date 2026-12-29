@@ -1,0 +1,46 @@
+name: TalkUp
+options:
+  bundleIdPrefix: com.alrsolutions
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+targets:
+  TalkUp:
+    type: application
+    platform: iOS
+    sources:
+      - TalkUp
+    info:
+      path: TalkUp/Info.plist
+      properties:
+        CFBundleDisplayName: TalkUp
+        CFBundleName: TalkUp
+        UILaunchScreen:
+          UIColorName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: TalkUp needs the camera for video calls and sending photos.
+        NSMicrophoneUsageDescription: TalkUp needs the microphone for audio and video calls.
+        NSContactsUsageDescription: TalkUp uses your contacts only when you tap Import Contacts, to show which contacts are already on TalkUp.
+        NSPhotoLibraryUsageDescription: TalkUp needs photo access when you choose a photo to send or set as your profile picture.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.alrsolutions.talkup
+        PRODUCT_NAME: TalkUp
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+schemes:
+  TalkUp:
+    build:
+      targets:
+        TalkUp: all
+    run:
+      config: Debug
+    archive:
+      config: Release
