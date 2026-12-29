@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>TalkUp</string>
+	<key>CFBundleName</key>
+	<string>TalkUp</string>
+	<key>NSCameraUsageDescription</key>
+	<string>TalkUp needs the camera for video calls and sending photos.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>TalkUp uses your contacts only when you tap Import Contacts, to show which contacts are already on TalkUp.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>TalkUp needs the microphone for audio and video calls.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>TalkUp needs photo access when you choose a photo to send or set as your profile picture.</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string></string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>
